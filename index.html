@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Toggle Cards</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="bg-orb orb-1"></div>
+      <div class="bg-orb orb-2"></div>
+      <div class="grid-overlay"></div>
+
+      <main class="accordion-app">
+        <section class="accordion-card">
+          <div class="top-badge">Mini Project</div>
+
+          <h1 class="accordion-title">Simple Toggle Cards</h1>
+          <p class="accordion-subtitle">
+            A clean accordion UI with smooth interactions, premium dark styling,
+            and beginner-friendly JavaScript logic.
+          </p>
+
+          <div class="accordion-list">
+            <article class="toggle-card active">
+              <button class="toggle-header">
+                <div class="toggle-header-left">
+                  <span class="toggle-number">01</span>
+                  <span class="toggle-heading"
+                    >What is this project about?</span
+                  >
+                </div>
+                <span class="toggle-icon">+</span>
+              </button>
+
+              <div class="toggle-body">
+                <p>
+                  This project is a simple accordion interface where users can
+                  click cards to show or hide content.
+                </p>
+              </div>
+            </article>
+
+            <article class="toggle-card">
+              <button class="toggle-header">
+                <div class="toggle-header-left">
+                  <span class="toggle-number">02</span>
+                  <span class="toggle-heading"
+                    >Why is it good for practice?</span
+                  >
+                </div>
+                <span class="toggle-icon">+</span>
+              </button>
+
+              <div class="toggle-body">
+                <p>
+                  It helps you practice DOM selection, click events, conditional
+                  logic, and class toggling in a clean real-world example.
+                </p>
+              </div>
+            </article>
+
+            <article class="toggle-card">
+              <button class="toggle-header">
+                <div class="toggle-header-left">
+                  <span class="toggle-number">03</span>
+                  <span class="toggle-heading">What can I improve later?</span>
+                </div>
+                <span class="toggle-icon">+</span>
+              </button>
+
+              <div class="toggle-body">
+                <p>
+                  You can add icons, smoother height animations, keyboard
+                  accessibility, or a version where multiple cards stay open.
+                </p>
+              </div>
+            </article>
+
+            <article class="toggle-card">
+              <button class="toggle-header">
+                <div class="toggle-header-left">
+                  <span class="toggle-number">04</span>
+                  <span class="toggle-heading"
+                    >Can this go into a portfolio?</span
+                  >
+                </div>
+                <span class="toggle-icon">+</span>
+              </button>
+
+              <div class="toggle-body">
+                <p>
+                  Yes. Even though the logic is simple, the final result can
+                  look modern, polished, and very solid for a front-end
+                  portfolio.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
